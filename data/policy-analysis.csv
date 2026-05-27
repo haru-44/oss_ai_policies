@@ -1,0 +1,51 @@
+project_id,policy_found,last_updated,disclosure_specificity,human_responsibility_types,restricted_or_prohibited_uses,reason_categories
+arviz-devs_arviz,no,2026/5/27,,,,
+astropy_astropy,yes,2026/5/27,no-disclosure,author responsibility;understanding requirement;legal certification,AI-generated review replies;unreviewed AI output,license compatibility;quality;community trust;contributor education
+Blosc_c-blosc2,yes,2026/5/27,tool-only,understanding requirement;verification requirement;review burden principle,AI-generated code;AI-generated report;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;quality;community trust;contributor education
+bokeh_bokeh,yes,2026/5/27,conditional-disclosure,understanding requirement;verification requirement;review burden principle,AI-generated review replies;mass AI submissions;unreviewed AI output,review burden;maintainer burnout;quality;contributor education
+Cantera_cantera,yes,2026/5/27,scope-specific;provenance-specific;conditional-disclosure,understanding requirement;verification requirement;review burden principle;legal certification,AI-generated code;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;community trust;contributor education
+conda_conda,yes,2026/5/27,no-disclosure,author responsibility;understanding requirement;verification requirement;review burden principle;legal certification,unreviewed AI output,review burden;quality;license compatibility;contributor education
+cupy_cupy,yes,2026/5/27,no-disclosure,review burden principle,AI-generated report;mass AI submissions,review burden;maintainer burnout;quality;project identity
+dask_dask,yes,2026/5/27,tool-only,author responsibility;understanding requirement,AI-generated code;AI-generated review replies;unreviewed AI output,community trust;contributor education;project identity
+econ-ark_HARK,no,2026/5/27,,,,
+FEniCS_dolfinx,yes,2026/5/27,tool-only;scope-specific;verification-specific,author responsibility;understanding requirement;verification requirement;review burden principle;legal certification,AI-generated code;undisclosed AI use;unreviewed AI output,code provenance;license compatibility;quality;community trust;security risk
+fortran-lang_fpm,no,2026/5/27,,,,
+gammapy_gammapy,no,2026/5/27,,,,
+geopandas_geopandas,no,2026/5/27,,,,
+gnu-octave_octave,no,2026/5/27,,,,
+InsightSoftwareConsortium_ITK,yes,2026/5/27,scope-specific;verification-specific;prompt/model-specific;conditional-disclosure,author responsibility;understanding requirement;verification requirement;review burden principle;legal certification;security responsibility,undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;community trust
+JuliaLang_julia,yes,2026/5/27,tool-only;scope-specific;provenance-specific,author responsibility;verification requirement;review burden principle,undisclosed AI use;unreviewed AI output;AI-generated review replies,review burden;code provenance;quality;community trust
+jump-dev_JuMP.jl,yes,2026/5/27,scope-specific;provenance-specific,author responsibility;understanding requirement;verification requirement;legal certification,AI-generated report;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;community trust;contributor education;project identity
+lfortran_lfortran,yes,2026/5/27,no-disclosure,understanding requirement;verification requirement,no restriction,quality;review burden
+matplotlib_matplotlib,yes,2026/5/27,scope-specific,author responsibility;understanding requirement;verification requirement;review burden principle,AI-generated code;AI-generated report;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;quality;community trust;contributor education;project identity
+MDAnalysis_mdanalysis,yes,2026/5/27,scope-specific;provenance-specific,author responsibility;understanding requirement;review burden principle;legal certification,AI-generated code;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;contributor education
+mlpack_mlpack,yes,2026/5/27,no-disclosure,author responsibility;understanding requirement;legal certification,unreviewed AI output,license compatibility;quality;contributor education
+napari_napari,yes,2026/5/27,no-disclosure;provenance-specific,author responsibility;understanding requirement;verification requirement;review burden principle,unreviewed AI output;AI-generated review replies,review burden;quality;contributor education;project identity;community trust
+networkx_networkx,yes,2026/5/27,tool-only,author responsibility;understanding requirement;verification requirement;review burden principle,undisclosed AI use;unreviewed AI output;AI-generated report;AI-generated review replies,review burden;quality;contributor education;project identity;community trust
+nipy_nibabel,no,2026/5/27,,,,
+nteract_nteract,yes,2026/5/27,not-specified,verification requirement,no restriction,quality
+numpy_numpy,yes,2026/5/27,tool-only;scope-specific;provenance-specific,author responsibility;understanding requirement;verification requirement;review burden principle;legal certification,AI-generated code;AI-generated report;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;community trust;project identity;contributor education
+openfheorg_openfhe-development,no,2026/5/27,,,,
+openproblems-bio_openproblems,no,2026/5/27,,,,
+OSGeo_gdal,yes,2026/5/27,scope-specific;provenance-specific;tool-only,author responsibility;understanding requirement;verification requirement;review burden principle,AI-generated code;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;project identity
+OSGeo_grass,yes,2026/5/27,scope-specific;conditional-disclosure,author responsibility;understanding requirement;verification requirement,AI-generated review replies;unreviewed AI output,quality;license compatibility;contributor education;community trust
+pandas-dev_pandas,yes,2026/5/27,tool-only,verification requirement;review burden principle,undisclosed AI use;unreviewed AI output,review burden;quality
+Parsl_parsl,no,2026/5/27,,,,
+petsc_petsc,no,2026/5/27,,,,
+pybamm-team_PyBaMM,no,2026/5/27,,,,
+pydata_xarray,yes,2026/5/27,tool-only;verification-specific,author responsibility;understanding requirement;verification requirement;review burden principle,AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;quality;contributor education;code provenance
+pymc-devs_pymc,no,2026/5/27,,,,
+PyTables_PyTables,no,2026/5/27,,,,
+Rdatatable_data.table,yes,2026/5/27,provenance-specific,author responsibility;verification requirement;legal certification;security responsibility,AI-generated code;unreviewed AI output,license compatibility;code provenance;quality
+scikit-image_scikit-image,yes,2026/5/27,tool-only,author responsibility;understanding requirement;verification requirement;legal certification,AI-generated code;unreviewed AI output,license compatibility;quality
+scikit-learn_scikit-learn,yes,2026/5/27,tool-only;scope-specific;provenance-specific,author responsibility;understanding requirement;verification requirement;review burden principle,AI-generated code;AI-generated report;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;quality;contributor education;code provenance
+scipy_scipy,yes,2026/5/27,tool-only;scope-specific;provenance-specific,author responsibility;understanding requirement;verification requirement;review burden principle;legal certification,AI-generated code;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;community trust;contributor education;project identity
+sgkit-dev_sgkit,no,2026/5/27,,,,
+spyder-ide_spyder,no,2026/5/27,,,,
+stan-dev_stan,yes,2026/5/27,tool-only,author responsibility;understanding requirement;legal certification,undisclosed AI use;unreviewed AI output,code provenance;license compatibility;community trust;project identity
+sunpy_sunpy,yes,2026/5/27,scope-specific;verification-specific;conditional-disclosure,author responsibility;understanding requirement;verification requirement;review burden principle;legal certification,AI-generated code;AI-generated report;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;maintainer burnout;code provenance;license compatibility;quality;community trust;contributor education
+sympy_sympy,yes,2026/5/27,scope-specific;provenance-specific,author responsibility;understanding requirement;review burden principle;legal certification,AI-generated code;AI-generated review replies;undisclosed AI use;unreviewed AI output,review burden;code provenance;license compatibility;quality;community trust;contributor education;project identity
+tardis-sn_tardis,no,2026/5/27,,,,
+vega_vega,no,2026/5/27,,,,
+yt-project_yt,no,2026/5/27,,,,
+zarr-developers_zarr-python,yes,2026/5/27,not-specified,author responsibility;understanding requirement;verification requirement;review burden principle,AI-generated review replies;unreviewed AI output,review burden;quality;contributor education

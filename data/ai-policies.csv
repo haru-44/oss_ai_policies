@@ -1,0 +1,47 @@
+project_id,policy_url,title,policy_location
+astropy_astropy,https://github.com/astropy/astropy-project/blob/main/policies/ai-policy.md,Usage of Generative AI,official_docs
+Blosc_c-blosc2,https://github.com/Blosc/c-blosc2/blob/main/CONTRIBUTING.rst#automated-contributions-policy,Automated Contributions Policy,official_docs
+bokeh_bokeh,https://github.com/bokeh/bokeh/wiki/BEP-1:-Issues-and-PRs-management#ai-contribution-guidelines,AI Contribution Guidelines,official_docs
+Cantera_cantera,https://github.com/Cantera/cantera/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+Cantera_cantera,https://github.com/Cantera/cantera/blob/main/CONTRIBUTING.md,Contributing to Cantera,contributing_md
+conda_conda,https://github.com/conda/conda/blob/main/CONTRIBUTING.md#generative-ai,Generative AI,contributing_md
+cupy_cupy,https://docs.cupy.dev/en/latest/contribution.html#ai-policies,AI Policies,official_docs
+dask_dask,https://docs.dask.org/en/latest/develop.html#automated-contributions-and-ai-policy,Automated Contributions and AI Policy,official_docs
+FEniCS_dolfinx,https://github.com/FEniCS/dolfinx/blob/main/CONTRIBUTING.md#use-of-ai-tools-in-contributions,Use of AI tools in contributions,contributing_md
+InsightSoftwareConsortium_ITK,https://github.com/InsightSoftwareConsortium/ITK/blob/main/AGENTS.md,ITK AI Agent Guide,agents_md
+JuliaLang_julia,https://github.com/JuliaLang/julia/blob/master/CONTRIBUTING.md,Notes for Julia Contributors,contributing_md
+JuliaLang_julia,https://github.com/JuliaLang/julia/blob/master/AGENTS.md,Information for AI agents,agents_md
+jump-dev_JuMP.jl,https://jump.dev/JuMP.jl/latest/developers/ai_policy/,AI Policy,official_docs
+lfortran_lfortran,https://github.com/lfortran/lfortran/blob/main/AGENTS.md,Repository Guidelines,agents_md
+matplotlib_matplotlib,https://matplotlib.org/devdocs/devel/contribute.html#use-of-generative-ai,Use of Generative AI,official_docs
+MDAnalysis_mdanalysis,https://github.com/MDAnalysis/mdanalysis/blob/develop/AI_POLICY.md,MDAnalysis AI-generated contributions policy,official_docs
+MDAnalysis_mdanalysis,https://github.com/MDAnalysis/mdanalysis/blob/develop/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+mlpack_mlpack,https://github.com/mlpack/mlpack/blob/master/CONTRIBUTING.md,Contributing to mlpack,contributing_md
+napari_napari,https://napari.org/dev/developers/contributing/ai.html,AI use policy and guidelines,official_docs
+networkx_networkx,https://github.com/networkx/networkx/blob/main/CONTRIBUTING.rst#automated-contributions-policy,Automated Contributions Policy,contributing_md
+nteract_nteract,https://github.com/nteract/nteract/blob/main/AGENTS.md,Agent Instructions,agents_md
+numpy_numpy,https://numpy.org/devdocs/dev/ai_policy.html,AI Policy,official_docs
+numpy_numpy,https://github.com/numpy/numpy/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+OSGeo_gdal,https://gdal.org/en/stable/community/ai_tool_policy.html,LLM tool policy,official_docs
+OSGeo_gdal,https://github.com/OSGeo/gdal/blob/master/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+OSGeo_gdal,https://github.com/OSGeo/gdal/blob/master/AGENTS.md,AGENTS instructions,agents_md
+OSGeo_grass,https://github.com/OSGeo/grass/blob/main/CONTRIBUTING.md#ai-use-policy,AI use policy,contributing_md
+pandas-dev_pandas,https://pandas.pydata.org/docs/dev/development/contributing.html#automated-contributions-policy,Automated contributions policy,official_docs
+pandas-dev_pandas,https://github.com/pandas-dev/pandas/blob/main/AGENTS.md,pandas Agent Instructions,agents_md
+pandas-dev_pandas,https://github.com/pandas-dev/pandas/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+pydata_xarray,https://docs.xarray.dev/en/latest/contribute/ai-policy.html,AI Usage Policy,official_docs
+pydata_xarray,https://github.com/pydata/xarray/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+pydata_xarray,https://github.com/pydata/xarray/blob/main/CLAUDE.md,xarray development setup,agents_md
+Rdatatable_data.table,https://github.com/Rdatatable/data.table/blob/master/.github/CONTRIBUTING.md,Community and Governance,contributing_md
+scikit-image_scikit-image,https://github.com/scikit-image/scikit-image/blob/main/CONTRIBUTING.rst#ai-policy,AI Policy,contributing_md
+scikit-learn_scikit-learn,https://scikit-learn.org/stable/developers/contributing.html#automated-contributions-policy,Automated Contributions Policy,official_docs
+scikit-learn_scikit-learn,https://github.com/scikit-learn/scikit-learn/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+scikit-learn_scikit-learn,https://github.com/scikit-learn/scikit-learn/blob/main/AGENTS.md,AGENTS Instruction,agents_md
+scipy_scipy,https://scipy.github.io/devdocs/dev/conduct/ai_policy.html,AI Policy,official_docs
+scipy_scipy,https://github.com/scipy/scipy/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+stan-dev_stan,https://github.com/stan-dev/stan/wiki/AI-Contribution-Policy,AI Contribution Policy,official_docs
+sunpy_sunpy,https://docs.sunpy.org/en/latest/dev_guide/contents/ai_usage.html,AI Usage,official_docs
+sunpy_sunpy,https://github.com/sunpy/.github/blob/main/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+sympy_sympy,https://docs.sympy.org/dev/contributing/ai-generated-code-policy.html,AI Generated Code and Communication Policy,official_docs
+sympy_sympy,https://github.com/sympy/sympy/blob/master/.github/PULL_REQUEST_TEMPLATE.md,,pr_template
+zarr-developers_zarr-python,https://zarr.readthedocs.io/en/stable/contributing/#ai-assisted-contributions,AI-assisted contributions,official_docs
